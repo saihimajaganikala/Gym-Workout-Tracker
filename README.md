@@ -28,6 +28,7 @@ A console-based Java application that helps users manage and track their workout
 - Collections
 - File I/O
 - Exception Handling
-Author
+
+## Author
 
 Sai Himaja Ganikala
